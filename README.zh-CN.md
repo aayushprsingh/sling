@@ -188,17 +188,6 @@ uv run --locked ruff check src         # lint
 
 CI 在每次 push 时运行以上两项。
 
-## Star 曲线
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=lywlywlywlywlyw/sling&type=Date&theme=github-dark">
-    <img src="https://api.star-history.com/svg?repos=lywlywlywlywlyw/sling&type=Date&theme=github-light" alt="Star History Chart" width="720">
-  </picture>
-  <br>
-  <a href="https://star-history.com/#lywlywlywlywlyw/sling&Date">Star 曲线</a>
-</p>
-
 ## 许可证
 
 [MIT](LICENSE)
